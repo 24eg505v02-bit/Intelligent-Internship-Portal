@@ -1,0 +1,22 @@
+<tr th:each="internship : ${internships}">
+
+<td th:text="${internship.title}"></td>
+<td th:text="${internship.company}"></td>
+<td th:text="${internship.location}"></td>
+<td th:text="${internship.salary}"></td>
+
+<td>
+
+<form action="/apply" method="post">
+
+<input type="hidden"
+       name="internshipId"
+       th:value="${internship.id}" />
+
+<button type="submit">Apply</button>
+
+</form>
+
+</td>
+
+</tr>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+<title>Applicants</title>
+</head>
+
+<body>
+
+<h2>Applicants</h2>
+
+<table border="1">
+
+<tr>
+<th>Student ID</th>
+<th>Status</th>
+</tr>
+
+<tr th:each="app : ${applications}">
+
+<td th:text="${app.studentId}"></td>
+<td th:text="${app.status}"></td>
+
+</tr>
+
+</table>
+
+</body>
+
+</html>
